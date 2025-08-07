@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Registration Complete - Robux Giveaway</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Bebas Neue', cursive;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(26, 26, 26, 0.9);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            max-width: 600px;
+            width: 100%;
+            border: 2px solid #333;
+            text-align: center;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .title {
+            font-size: 3rem;
+            color: #00ff88;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #cccccc;
+            margin-bottom: 30px;
+            font-family: Arial, sans-serif;
+        }
+
+        .success-message {
+            background: linear-gradient(45deg, #00ff88, #00cc6a);
+            color: #000;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .verification-notice {
+            background: #ff6b35;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #ff4444;
+        }
+
+        .verification-notice h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .verification-notice p {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .email-status {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #00ff88;
+        }
+
+        .email-status.error {
+            border-left-color: #ff4444;
+        }
+
+        .email-status h3 {
+            color: #00ff88;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .email-status.error h3 {
+            color: #ff4444;
+        }
+
+        .email-status p {
+            font-family: Arial, sans-serif;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #cccccc;
+        }
+
+        .next-steps {
+            background: #2a2a2a;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .next-steps h3 {
+            color: #00ff88;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        .next-steps ol {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #cccccc;
+            padding-left: 20px;
+        }
+
+        .next-steps li {
+            margin-bottom: 8px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #333, #555);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-top: 20px;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .prize-reminder {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: #000;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .title {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">🎉</div>
+        
+        <h1 class="title">REGISTRATION COMPLETE!</h1>
+        <p class="subtitle">Welcome to the giveaway, {{ name }}!</p>
+
+        <div class="success-message">
+            <strong>🎊 Congratulations!</strong><br>
+            Your entry has been successfully submitted to our 1,000 Robux Giveaway!
+        </div>
+
+        <div class="prize-reminder">
+            🏆 4 LUCKY WINNERS • 1,000 ROBUX EACH
+        </div>
+
+        {% if email_sent %}
+        <div class="email-status">
+            <h3>📧 Email Confirmation Sent</h3>
+            <p>A confirmation email has been sent to your registered email address. Please check your inbox (and spam folder) for further details.</p>
+        </div>
+        {% else %}
+        <div class="email-status error">
+            <h3>⚠️ Email Issue</h3>
+            <p>There was an issue sending the confirmation email, but your registration is still valid. Please contact support if you need assistance.</p>
+        </div>
+        {% endif %}
+
+        <div class="verification-notice">
+            <h3>⚠️ IMPORTANT - Verification Required</h3>
+            <p>To complete your entry and be eligible for the giveaway, you must complete the verification step. Please check your email and follow the instructions provided.</p>
+        </div>
+
+        <div class="next-steps">
+            <h3>📋 What Happens Next?</h3>
+            <ol>
+                <li>Complete the verification process (check your email)</li>
+                <li>Wait for the giveaway period to end</li>
+                <li>Winners will be randomly selected</li>
+                <li>Winners will be contacted via email</li>
+                <li>Robux will be transferred to winners' accounts</li>
+            </ol>
+        </div>
+
+        <a href="/" class="back-btn">← Back to Home</a>
+    </div>
+</body>
+</body>
+</html>
